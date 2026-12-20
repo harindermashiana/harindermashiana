@@ -1,6 +1,7 @@
 # Harinder Singh Mashiana
 
-**Data Scientist II @ Amazon** • **MS Data Science (Columbia University)**  
+Data Scientist II at Amazon building large-scale ML systems. Currently focused on AI engineering, LLM applications, retrieval systems and model optimization. 
+
 Forecasting • Experimentation • Recommenders • NLP/LLMs • RAG • Optimization  
 📍 Seattle, WA • LinkedIn: https://www.linkedin.com/in/harinder-mashiana/ • GitHub: https://github.com/harindermashiana
 
