@@ -56,7 +56,7 @@ Repo: https://github.com/harindermashiana/collegeSalaries
 
 ---
 ## Resume projects (not yet linked to a public repo)
-If you’d like, I can help you open-source these with clean READMEs + runnable demos:
+
 - **LLM Guardrail Implementation** — ensemble guardrails + classical ML to improve restricted-topic detection
 - **LLM-Based Product Recommender** — personalization with attention mechanisms
 - **Credit Risk Assessment** — RF/XGBoost pipeline for default prediction
